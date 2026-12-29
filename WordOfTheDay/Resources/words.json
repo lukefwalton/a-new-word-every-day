@@ -5523,6 +5523,13 @@
     "band": 4
   },
   {
+    "id": 950633882971662,
+    "word": "coeval",
+    "pos": "adj",
+    "definition": "of the same age or period",
+    "band": 4
+  },
+  {
     "id": 2222695611922346,
     "word": "communiqué",
     "pos": "n",
@@ -5548,6 +5555,13 @@
     "word": "conflagration",
     "pos": "n",
     "definition": "a large destructive fire",
+    "band": 4
+  },
+  {
+    "id": 1624720069919460,
+    "word": "confrère",
+    "pos": "n",
+    "definition": "a fellow member of a profession",
     "band": 4
   },
   {
@@ -7833,10 +7847,52 @@
     "band": 5
   },
   {
+    "id": 3002840207882273,
+    "word": "commensal",
+    "pos": "n",
+    "definition": "one who shares a table with another",
+    "band": 5
+  },
+  {
+    "id": 3652438758532970,
+    "word": "congener",
+    "pos": "n",
+    "definition": "a person or thing of the same kind",
+    "band": 5
+  },
+  {
+    "id": 158333391337473,
+    "word": "consanguinity",
+    "pos": "n",
+    "definition": "kinship through common ancestry",
+    "band": 5
+  },
+  {
+    "id": 1250382960646774,
+    "word": "consilience",
+    "pos": "n",
+    "definition": "the convergence of independent lines of evidence",
+    "band": 5
+  },
+  {
+    "id": 1548287118034300,
+    "word": "consubstantial",
+    "pos": "adj",
+    "definition": "of the same substance or essence",
+    "band": 5
+  },
+  {
     "id": 2121068295705419,
     "word": "consumptive",
     "pos": "adj",
     "definition": "wasting away, as with tuberculosis",
+    "band": 5
+  },
+  {
+    "id": 1138542057604446,
+    "word": "conterminous",
+    "pos": "adj",
+    "definition": "sharing a common boundary",
     "band": 5
   },
   {
@@ -9867,6 +9923,13 @@
     "word": "cognomen",
     "pos": "n",
     "definition": "a nickname or inherited family name",
+    "band": 6
+  },
+  {
+    "id": 559144811022236,
+    "word": "collactaneous",
+    "pos": "adj",
+    "definition": "having been nursed with the same milk",
     "band": 6
   },
   {

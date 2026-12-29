@@ -9402,6 +9402,18 @@
     "band": 4
   },
   {
+    "word": "coeval",
+    "pos": "adj",
+    "definition": "of the same age or period",
+    "band": 4
+  },
+  {
+    "word": "confrère",
+    "pos": "n",
+    "definition": "a fellow member of a profession",
+    "band": 4
+  },
+  {
     "word": "abattoir",
     "pos": "n",
     "definition": "a building where livestock is slaughtered for meat",
@@ -9507,6 +9519,42 @@
     "word": "ovine",
     "pos": "adj",
     "definition": "of or resembling sheep",
+    "band": 5
+  },
+  {
+    "word": "consanguinity",
+    "pos": "n",
+    "definition": "kinship through common ancestry",
+    "band": 5
+  },
+  {
+    "word": "commensal",
+    "pos": "n",
+    "definition": "one who shares a table with another",
+    "band": 5
+  },
+  {
+    "word": "congener",
+    "pos": "n",
+    "definition": "a person or thing of the same kind",
+    "band": 5
+  },
+  {
+    "word": "consilience",
+    "pos": "n",
+    "definition": "the convergence of independent lines of evidence",
+    "band": 5
+  },
+  {
+    "word": "consubstantial",
+    "pos": "adj",
+    "definition": "of the same substance or essence",
+    "band": 5
+  },
+  {
+    "word": "conterminous",
+    "pos": "adj",
+    "definition": "sharing a common boundary",
     "band": 5
   },
   {
@@ -9687,6 +9735,12 @@
     "word": "taurine",
     "pos": "adj",
     "definition": "of or resembling a bull",
+    "band": 6
+  },
+  {
+    "word": "collactaneous",
+    "pos": "adj",
+    "definition": "having been nursed with the same milk",
     "band": 6
   }
 ]
